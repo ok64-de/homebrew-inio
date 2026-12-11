@@ -5,8 +5,8 @@
 # built, signed and notarized in the app's repository
 # (scripts/build-cli-tools.sh) and uploaded by scripts/publish-cli-tools.sh.
 cask "inio-cli" do
-  version "2.1.1"
-  sha256 "da66d8c69f2b2135f9f0571c8f9d59b1d6ac240c7d1da4d183d5d2dfdda77a82"
+  version "2.2.0"
+  sha256 "b8448ede7cf11539fc302c9cf13c988a19da495213d20b2cf2fe1567dc9e5a68"
 
   url "https://github.com/ok64-de/homebrew-inio/releases/download/v#{version}/inio-cli-#{version}.zip"
   name "inio command-line tools"
